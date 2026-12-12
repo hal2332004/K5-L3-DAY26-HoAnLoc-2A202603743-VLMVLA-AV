@@ -1,0 +1,11 @@
+time,command,commit,solution_sha,outcome
+2026-12-13T02:17:35+07:00,predict A,3e60745,d27e27efe768,147 ký tự
+2026-12-13T02:17:36+07:00,predict B,3e60745,d27e27efe768,156 ký tự
+2026-12-13T02:17:37+07:00,predict C,3e60745,d27e27efe768,160 ký tự
+2026-12-13T02:17:38+07:00,predict E,3e60745,d27e27efe768,166 ký tự
+2026-12-13T02:18:17+07:00,tau,3e60745,d27e27efe768,"lần 1, chọn tau 0.4, eval 5/5, 31 s"
+2026-12-13T02:19:19+07:00,guard --fallback,3e60745,d27e27efe768,"lần 1, chọn lane_ttc4.5, eval 4/5, 62 s"
+2026-12-13T02:20:47+07:00,stale,3e60745,d27e27efe768,"lần 1, 88 s"
+2026-12-13T02:21:43+07:00,handback,3e60745,d27e27efe768,"lần 1, 25/25 eval tới đích, 56 s"
+2026-12-13T02:21:49+07:00,window,3e60745,d27e27efe768,W0.5:P0.18/R0.34 W1:P0.13/R0.44 W2:P0.07/R0.46 W3:P0.06/R0.52
+2026-12-13T02:22:01+07:00,jerk,3e60745,d27e27efe768,blend0:121.78 blend0.5:16.54
